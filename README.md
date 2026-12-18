@@ -2,7 +2,7 @@
 
 I'm Seb, currently studying Computer Science at the **University of Texas at Austin**. :)
 
-I build productivity and progression-related projects—shifting my focus toward deeper-tech systems.  
+I build productivity and progression related projects (shifting my focus toward deeper-tech systems).
 Also built a brand with over **20,000+ supporters**.
 
 ---
@@ -16,7 +16,7 @@ Currently working on a productivity app that blocks distracting apps and unlocks
 *Currently targeting iOS, with plans to expand across all platforms.*
 
 #### Future Project
-- A YouTube extension or web app focused strictly on educational and informational content—blocking out the noise.
+- A YouTube extension or web app focused strictly on educational and informational content (blocking out the noise).
 
 ---
 
