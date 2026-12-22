@@ -8,7 +8,7 @@ Also built a brand with over **20,000+ supporters**.
 ---
 
 ### Main Project
-Currently working on a productivity app that blocks distracting apps and unlocks them as you complete your tasks and habits.
+Currently working on a time-blocking planner app that blocks distracting apps and unlocks them as you complete your tasks and habits.
 
 - **Client:** Swift, SwiftUI, SwiftData *(local persistence)*
 - **Backend:** Spring Boot, PostgreSQL, JWT auth *(+ Sign in with Apple)*
